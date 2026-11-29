@@ -17,7 +17,7 @@
   <b>A private, open-source desktop AI overlay with screen intelligence, native LaTeX math, and multi-provider LLM support.</b>
 </p>
 
-[⚡ Highlights](#-highlights) • [⚖️ SkoreAI vs Paid Tools](#-skoreai-vs-paid-tools) • [📜 Rulesets](#-specialized-task-rulesets) • [⌨️ Shortcuts](#️-keyboard-shortcuts) • [🚀 Quick Start](#-quick-start) • [💖 Sponsor](#-support--sponsorship)
+[⚡ Highlights](#-highlights) • [⚖️ SkoreAI vs Paid Tools](#-skoreai-vs-paid-tools) • [📜 Rulesets](#-specialized-task-rulesets) • [⌨️ Shortcuts](#️-keyboard-shortcuts) • [🚀 Installation](#-installation--quick-start) • [💖 Sponsor](#-support--sponsorship)
 
 </div>
 
@@ -141,12 +141,32 @@ SkoreAI includes 6 pre-tuned behavior profiles accessible with a single click:
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Installation & Quick Start
 
-### 📥 Option 1: Direct Windows Setup (Recommended)
-Download and run **[SkoreAI-Setupv1.0.0.exe](https://github.com/pk2010-ux/SkoreAI/releases/download/v1.0.0/SkoreAI-Setupv1.0.0.exe)** from the latest [GitHub Release](https://github.com/pk2010-ux/SkoreAI/releases/tag/v1.0.0). It installs SkoreAI onto your Windows PC with a Start Menu entry, desktop shortcut, and uninstaller.
+### 📥 Option 1: Windows Installer (Recommended for Users)
 
-### 💻 Option 2: Run From Source (Developers)
+Get up and running in under 60 seconds with the pre-compiled native installer:
+
+1. **Download the Installer**:  
+   Head to the **[Latest Release (v1.0.0)](https://github.com/pk2010-ux/SkoreAI/releases/latest)** and download **`SkoreAI-Setupv1.0.0.exe`**.
+2. **Run Setup**:  
+   Double-click `SkoreAI-Setupv1.0.0.exe` to start the installation wizard.
+   > **Note on Windows SmartScreen**: Because SkoreAI is an open-source project without a paid corporate code-signing certificate, Windows Defender SmartScreen may display an *"Unrecognized app"* notice. Click **More info** ➔ **Run anyway**.
+3. **Finish & Launch**:  
+   The installer automatically:
+   - Installs the app to your user programs folder
+   - Creates a **Desktop Shortcut**
+   - Registers **SkoreAI** in your Windows **Start Menu**
+   - Adds an entry in **Windows Settings ➔ Installed Apps** for clean uninstallation
+4. **First-Time Configuration**:  
+   - Open SkoreAI (or press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>).
+   - Click the **Settings (⚙️)** icon in the header.
+   - Paste your free [Google Gemini API Key](https://aistudio.google.com/app/apikey) or [Groq Cloud Key](https://console.groq.com/keys).
+   - Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> anytime to snap and analyze your active screen!
+
+---
+
+### 💻 Option 2: Build & Run from Source (Developers)
 
 #### Prerequisites
 - [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
