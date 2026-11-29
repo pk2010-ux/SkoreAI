@@ -20,16 +20,19 @@ export default function App() {
       const saved = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        // Auto-migrate deprecated Groq preview models
+        // Auto-migrate deprecated models
         if (parsed.model === 'llama-3.2-11b-vision-preview' || parsed.model === 'llama-3.2-90b-vision-preview') {
-          parsed.model = 'meta-llama/llama-4-scout-17b-16e-instruct';
+          parsed.model = 'qwen/qwen3.8-27b';
+        }
+        if (parsed.provider === 'gemini' && (!parsed.model || parsed.model === 'gemini-2.0-flash' || parsed.model === 'gemini-1.5-flash')) {
+          parsed.model = 'gemini-3.5-flash-lite';
         }
         return parsed;
       }
     } catch (e) {}
     return {
       provider: 'gemini',
-      model: 'gemini-2.0-flash',
+      model: 'gemini-3.5-flash-lite',
       responseMode: 'quick',
       activeRulesetId: 'general',
       keys: {},

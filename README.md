@@ -88,8 +88,8 @@ flowchart TD
     end
 
     subgraph LLMs["Direct Client-Side HTTPS Endpoints"]
-        Gemini["Google Gemini API<br/>(gemini-2.0-flash / 1.5-flash)"]
-        Groq["Groq Cloud API<br/>(llama-4-scout / llama-3.3)"]
+        Gemini["Google Gemini API<br/>(gemini-3.5-flash-lite / 2.5-flash)"]
+        Groq["Groq Cloud API<br/>(qwen/qwen3.8-27b / llama-3.3)"]
         OpenRouter["OpenRouter API<br/>(Free & Open Weights)"]
         OpenAI["OpenAI API<br/>(gpt-4o-mini / gpt-4o)"]
     end
@@ -130,8 +130,8 @@ SkoreAI includes 6 pre-tuned behavior profiles accessible with a single click:
 
 | Provider | Recommended Model | Multimodal Vision | Free Tier Available | API Key Link |
 | :--- | :--- | :---: | :---: | :--- |
-| **Google Gemini** | `gemini-2.0-flash` | Yes | Yes (1,500 req/day) | [Google AI Studio](https://aistudio.google.com/app/apikey) |
-| **Groq Cloud** | `meta-llama/llama-4-scout-17b-16e-instruct` | Yes | Yes (High speed) | [Groq Console](https://console.groq.com/keys) |
+| **Google Gemini** | `gemini-3.5-flash-lite` | Yes | Yes (1,500 req/day) | [Google AI Studio](https://aistudio.google.com/app/apikey) |
+| **Groq Cloud** | `qwen/qwen3.8-27b` | Yes | Yes (Ultra fast) | [Groq Console](https://console.groq.com/keys) |
 | **OpenRouter** | `meta-llama/llama-3.2-11b-vision-instruct:free` | Yes | Yes | [OpenRouter Keys](https://openrouter.ai/keys) |
 | **OpenAI** | `gpt-4o-mini` | Yes | Standard API | [OpenAI Platform](https://platform.openai.com/api-keys) |
 

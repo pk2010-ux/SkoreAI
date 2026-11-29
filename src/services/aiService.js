@@ -6,11 +6,11 @@ export const PROVIDERS = {
     id: 'gemini',
     name: 'Google Gemini',
     badge: 'Free Tier Available',
-    defaultModel: 'gemini-2.0-flash',
+    defaultModel: 'gemini-3.5-flash-lite',
     models: [
-      { id: 'gemini-2.0-flash', name: 'Gemini 2.0 Flash (Recommended, Vision)' },
-      { id: 'gemini-1.5-flash', name: 'Gemini 1.5 Flash (Fast, Vision)' },
-      { id: 'gemini-1.5-pro', name: 'Gemini 1.5 Pro (Deep Reasoning, Vision)' }
+      { id: 'gemini-3.5-flash-lite', name: 'Gemini 3.5 Flash Lite (Recommended, Vision)' },
+      { id: 'gemini-2.5-flash', name: 'Gemini 2.5 Flash (Fast, Vision)' },
+      { id: 'gemini-2.5-pro', name: 'Gemini 2.5 Pro (Deep Reasoning, Vision)' }
     ],
     keyPlaceholder: 'AIzaSy...',
     keyUrl: 'https://aistudio.google.com/app/apikey',
@@ -20,9 +20,10 @@ export const PROVIDERS = {
     id: 'groq',
     name: 'Groq Cloud',
     badge: 'Ultra Fast Free Tier',
-    defaultModel: 'meta-llama/llama-4-scout-17b-16e-instruct',
+    defaultModel: 'qwen/qwen3.8-27b',
     models: [
-      { id: 'meta-llama/llama-4-scout-17b-16e-instruct', name: 'Llama 4 Scout 17B (Vision Replacement)' },
+      { id: 'qwen/qwen3.8-27b', name: 'Qwen 3.8 27B (Recommended, Vision & Text)' },
+      { id: 'meta-llama/llama-4-scout-17b-16e-instruct', name: 'Llama 4 Scout 17B (Vision)' },
       { id: 'llama-3.3-70b-versatile', name: 'Llama 3.3 70B Versatile (Text Reasoning)' },
       { id: 'llama-3.1-8b-instant', name: 'Llama 3.1 8B Instant (Ultra Fast Text)' }
     ],
