@@ -1,0 +1,12 @@
+# GitHub Sponsors & Community Funding Configuration
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button
+
+github: [pk2010-ux]
+
+# Custom sponsorship links (up to 4 URLs allowed by GitHub)
+# Note: GitHub requires custom links to be valid HTTP/HTTPS URLs.
+custom:
+  # Link to a dedicated sponsorship page, personal site, or Gist containing your UPI & Crypto addresses
+  - 'https://github.com/pk2010-ux/SkoreAI#sponsorship'
+  # (Optional) Linktree / payment gateway link if you have one:
+  # - 'https://linktr.ee/your_username'
