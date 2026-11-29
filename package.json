@@ -1,5 +1,7 @@
 {
   "name": "skoreai",
+  "productName": "SkoreAI",
+  "appId": "com.skoreai.app",
   "version": "1.0.0",
   "description": "SkoreAI - Lightweight, stealth desktop AI assistant with screen intelligence and multi-provider LLM support (Google Gemini, Groq, OpenRouter, OpenAI)",
   "main": "electron/main.js",
@@ -7,7 +9,42 @@
     "dev": "concurrently -k \"cross-env BROWSER=none vite\" \"wait-on tcp:5173 && cross-env ELECTRON_START_URL=http://localhost:5173 node electron/runner.js electron/main.js\"",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "node electron/runner.js electron/main.js"
+    "start": "node electron/runner.js electron/main.js",
+    "dist": "vite build && electron-builder --win",
+    "pack": "electron-builder --dir"
+  },
+  "build": {
+    "appId": "com.skoreai.app",
+    "productName": "SkoreAI",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SkoreAI",
+      "artifactName": "SkoreAI-Setupv${version}.${ext}",
+      "runAfterFinish": true
+    }
   },
   "keywords": [
     "ai",
@@ -32,6 +69,7 @@
     "concurrently": "^9.1.2",
     "cross-env": "^7.0.3",
     "electron": "^40.0.0",
+    "electron-builder": "^26.18.0",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.17",
     "vite": "^6.2.0",

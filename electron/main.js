@@ -12,6 +12,7 @@ function createWindow() {
 
   mainWindow = new BrowserWindow({
     title: 'SkoreAI',
+    icon: path.join(__dirname, '../assets/icon.png'),
     width: 440,
     height: 680,
     x: Math.max(0, screenWidth - 470),

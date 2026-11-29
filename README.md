@@ -5,6 +5,8 @@
 <br/>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-success?style=for-the-badge&logo=github)](https://github.com/pk2010-ux/SkoreAI/releases/tag/v1.0.0)
+[![Download Windows](https://img.shields.io/badge/Download-Windows%20Setup%20(.exe)-0078D6?style=for-the-badge&logo=windows)](https://github.com/pk2010-ux/SkoreAI/releases/download/v1.0.0/SkoreAI-Setupv1.0.0.exe)
 [![Electron](https://img.shields.io/badge/Electron-40-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -141,11 +143,16 @@ SkoreAI includes 6 pre-tuned behavior profiles accessible with a single click:
 
 ## 🚀 Quick Start
 
-### Prerequisites
+### 📥 Option 1: Direct Windows Setup (Recommended)
+Download and run **[SkoreAI-Setupv1.0.0.exe](https://github.com/pk2010-ux/SkoreAI/releases/download/v1.0.0/SkoreAI-Setupv1.0.0.exe)** from the latest [GitHub Release](https://github.com/pk2010-ux/SkoreAI/releases/tag/v1.0.0). It installs SkoreAI onto your Windows PC with a Start Menu entry, desktop shortcut, and uninstaller.
+
+### 💻 Option 2: Run From Source (Developers)
+
+#### Prerequisites
 - [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
 - `npm` or `pnpm`
 
-### Installation
+#### Installation
 
 ```bash
 # Clone the repository

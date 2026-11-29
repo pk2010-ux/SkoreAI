@@ -11,6 +11,8 @@ node_modules/
 dist/
 build/
 out/
+release/
+*.exe
 
 # Environment and sensitive keys
 .env
