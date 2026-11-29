@@ -10,6 +10,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "start": "node electron/runner.js electron/main.js",
+    "preview:image": "node electron/runner.js electron/render-preview.js",
     "dist": "vite build && electron-builder --win",
     "pack": "electron-builder --dir"
   },
