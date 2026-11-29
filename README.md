@@ -2,6 +2,10 @@
 
 A lightweight, open-source desktop AI assistant with screen vision intelligence, task-specific rulesets, LaTeX math rendering, and multi-provider LLM support.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Support](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Sponsor-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](#-support--sponsorship)
+[![UPI](https://img.shields.io/badge/UPI-priyajitk%40fam-097969?style=flat-square)](#-instant-upi-india)
+
 ---
 
 ## Highlights
@@ -72,6 +76,29 @@ For live development with hot reload:
 ```bash
 npm run dev
 ```
+
+---
+
+## ☕ Support & Sponsorship
+
+If SkoreAI saves you time or replaces expensive monthly subscriptions for you, consider supporting its open-source development!
+
+### 🇮🇳 Instant UPI (India)
+
+| Method | Badge | Address (Tap / Copy) |
+| :--- | :---: | :--- |
+| **UPI** | ![UPI](https://img.shields.io/badge/UPI-Payment-097969?style=flat-square&logo=googlepay&logoColor=white) | `priyajitk@fam` |
+
+---
+
+### 🪙 Crypto Wallets
+
+| Network | Badge | Deposit Address |
+| :--- | :---: | :--- |
+| **Bitcoin** | ![BTC](https://img.shields.io/badge/BTC-Bitcoin-F7931A?style=flat-square&logo=bitcoin&logoColor=white) | `bc1qv35d0afmaeqv7sscdenuuqr3spsguq35vujy0s` |
+| **Solana** | ![SOL](https://img.shields.io/badge/SOL-Solana-14F195?style=flat-square&logo=solana&logoColor=black) | `FC157UKf5RtPU3PkGmXPpw8W3npLwPTuCuk1ZYE5d53T` |
+| **Ethereum** | ![ETH](https://img.shields.io/badge/ETH-Ethereum-627EEA?style=flat-square&logo=ethereum&logoColor=white) | `0x02177d64cDc562aa962A6E1d18fE099a71CAA30f` |
+| **Base** | ![BASE](https://img.shields.io/badge/Base-L2-0052FF?style=flat-square&logo=coinbase&logoColor=white) | `0x02177d64cDc562aa962A6E1d18fE099a71CAA30f` |
 
 ---
 
