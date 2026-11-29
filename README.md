@@ -2,16 +2,31 @@
 
 <img src="assets/banner.svg" alt="SkoreAI Banner" width="100%" />
 
-<br/>
+<br/><br/>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-success?style=for-the-badge&logo=github)](https://github.com/pk2010-ux/SkoreAI/releases/tag/v1.0.0)
-[![Download Windows](https://img.shields.io/badge/Download-Windows%20Setup%20(.exe)-0078D6?style=for-the-badge&logo=windows)](https://github.com/pk2010-ux/SkoreAI/releases/download/v1.0.0/SkoreAI-Setupv1.0.0.exe)
-[![Electron](https://img.shields.io/badge/Electron-40-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![KaTeX](https://img.shields.io/badge/KaTeX-Math-329894?style=for-the-badge&logo=latex&logoColor=white)](https://katex.org/)
-[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](#-support--sponsorship)
+<!-- Primary Call to Action Badges -->
+<a href="https://github.com/pk2010-ux/SkoreAI/releases/latest">
+  <img src="https://img.shields.io/badge/Download_Latest-v1.0.0_(Windows_x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" />
+</a>
+<a href="https://github.com/pk2010-ux/SkoreAI/releases">
+  <img src="https://img.shields.io/badge/All_Releases-Changelog-10B981?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
+</a>
+<a href="SPONSORS.md">
+  <img src="https://img.shields.io/badge/Sponsor_Project-UPI_%26_Crypto-FF5E5B?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor Project" />
+</a>
+
+<br/><br/>
+
+<!-- Tech Stack & Metadata Badges -->
+[![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11-blue?style=flat-square&logo=windows)](https://github.com/pk2010-ux/SkoreAI/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Electron](https://img.shields.io/badge/Electron-40-47848F?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![KaTeX](https://img.shields.io/badge/KaTeX-LaTeX_Math-329894?style=flat-square&logo=latex&logoColor=white)](https://katex.org/)
+[![Zero Telemetry](https://img.shields.io/badge/Zero_Telemetry-100%25_Private-success?style=flat-square)](SECURITY.md)
+
+<br/>
 
 <p align="center">
   <b>A private, open-source desktop AI overlay with screen intelligence, native LaTeX math, and multi-provider LLM support.</b>
@@ -20,6 +35,8 @@
 [⚡ Highlights](#-highlights) • [⚖️ SkoreAI vs Paid Tools](#-skoreai-vs-paid-tools) • [📜 Rulesets](#-specialized-task-rulesets) • [⌨️ Shortcuts](#️-keyboard-shortcuts) • [🚀 Installation](#-installation--quick-start) • [💖 Sponsor](#-support--sponsorship)
 
 </div>
+
+> 📦 **Direct Download**: Grab **[SkoreAI-Setupv1.0.0.exe](https://github.com/pk2010-ux/SkoreAI/releases/download/v1.0.0/SkoreAI-Setupv1.0.0.exe)** to install the native Windows app with Start Menu & Desktop shortcuts.
 
 ---
 
