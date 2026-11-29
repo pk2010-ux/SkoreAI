@@ -1,59 +1,149 @@
-# SkoreAI
+<div align="center">
 
-A lightweight, open-source desktop AI assistant with screen vision intelligence, task-specific rulesets, LaTeX math rendering, and multi-provider LLM support.
+<img src="assets/banner.svg" alt="SkoreAI Banner" width="100%" />
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Support](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Sponsor-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](#-support--sponsorship)
-[![UPI](https://img.shields.io/badge/UPI-priyajitk%40fam-097969?style=flat-square)](#-instant-upi-india)
+<br/>
 
----
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![Electron](https://img.shields.io/badge/Electron-40-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![KaTeX](https://img.shields.io/badge/KaTeX-Math-329894?style=for-the-badge&logo=latex&logoColor=white)](https://katex.org/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](#-support--sponsorship)
 
-## Highlights
+<p align="center">
+  <b>A private, open-source desktop AI overlay with screen intelligence, native LaTeX math, and multi-provider LLM support.</b>
+</p>
 
-- **Window Capture Protection**: Uses native Windows Display Affinity (`WDA_EXCLUDEFROMCAPTURE`) so the overlay remains completely invisible during screen recordings and video meetings (Zoom, Microsoft Teams, Google Meet, OBS).
-- **Task-Specific Behavior Rulesets**: Switch between specialized prompt profiles with a single click or build your own:
-  - **Technical Interview**: LeetCode solutions, time/space complexity ($O(N)$), and edge cases.
-  - **Multiple Choice & Exam**: Immediate letter answer (e.g. **(B)**) followed by a 1-2 sentence justification.
-  - **Math & Physics**: Rigorous step-by-step mathematical derivations with formulas.
-  - **Code Debugger**: Pinpoints bugs, explains the root cause, and provides drop-in fixed code.
-  - **Meeting & Summary**: Extracts action items, decisions, and key takeaways from slides or docs.
-  - **Custom Rulesets**: Create, edit, and save your own tailored prompt personas.
-- **LaTeX Math Support**: Formats inline math (`$...$`) and standalone display math (`$$...$$`) via KaTeX typography.
-- **Configurable Response Modes**:
-  - **Quick**: Outputs direct solutions, formulas, or code blocks to minimize token overhead and prevent rate limits.
-  - **Medium**: Delivers direct answers with concise reasoning steps.
-  - **Explained**: Provides in-depth explanations and proofs.
-- **Screen Intelligence Presets**: One-click shortcuts to solve problems, summarize screens, explain code, and extract text.
-- **Multi-Provider Engine**: Direct client-side connectivity to Google Gemini, Groq Cloud, OpenRouter, and OpenAI.
-- **Local Credential Storage**: API keys remain stored locally on your device with no third-party proxy.
+[⚡ Highlights](#-highlights) • [⚖️ SkoreAI vs Paid Tools](#-skoreai-vs-paid-tools) • [📜 Rulesets](#-specialized-task-rulesets) • [⌨️ Shortcuts](#️-keyboard-shortcuts) • [🚀 Quick Start](#-quick-start) • [💖 Sponsor](#-support--sponsorship)
+
+</div>
 
 ---
 
-## Keyboard Shortcuts
+## ⚡ Highlights
 
-| Shortcut | Description |
-| :--- | :--- |
-| `Ctrl + Alt + C` | Capture screen and run analysis |
-| `Ctrl + Alt + S` | Toggle overlay visibility (show/hide) |
-| `Ctrl + Alt + H` | Boss key / immediate hide |
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🛡️ Invisible Screen Sharing</h3>
+      <p>Uses Windows Native Window Display Affinity (<code>WDA_EXCLUDEFROMCAPTURE</code>). The overlay remains completely invisible during screen shares and recordings on <b>Zoom, Microsoft Teams, Google Meet, Discord, and OBS Studio</b>.</p>
+    </td>
+    <td width="50%">
+      <h3>📐 Native LaTeX & KaTeX Math</h3>
+      <p>Correctly formats complex mathematical formulas, fractions, roots, matrices, integrals, and Big-O notations for both inline (<code>$...$</code>) and standalone display (<code>$$...$$</code>) math.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📜 Dynamic Task Rulesets</h3>
+      <p>Switch between specialized prompt personas with a single tap: <b>LeetCode & Technical Interview, Multiple Choice & Exams, Math & Science Derivations, Code Debugger</b>, or create custom rulesets.</p>
+    </td>
+    <td width="50%">
+      <h3>⚡ 3-Tier Response Modes</h3>
+      <p>Toggle between <b>Quick</b> (direct answer/code only, avoids Groq rate limits), <b>Medium</b> (solution + key steps), and <b>Explained</b> (comprehensive derivation and analysis).</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔌 Free Multi-Provider Engine</h3>
+      <p>Direct client-side connectivity to <b>Google Gemini</b> (1,500 free requests/day), <b>Groq Cloud</b> (~300+ tok/s), <b>OpenRouter</b>, and <b>OpenAI</b>. Zero locked vendors.</p>
+    </td>
+    <td width="50%">
+      <h3>🔒 Local-First & Zero Telemetry</h3>
+      <p>API keys and custom prompts remain strictly on your local machine. All HTTPS calls travel directly to official provider APIs with no intermediary server.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Supported Providers
+## ⚖️ SkoreAI vs Paid Tools
 
-- **Google Gemini**: Recommended default for multimodal vision (`gemini-2.0-flash`).
-- **Groq Cloud**: High-speed inference with active models (`meta-llama/llama-4-scout-17b-16e-instruct`, `llama-3.3-70b-versatile`).
-- **OpenRouter**: Access to open-weight models and free tiers.
-- **OpenAI**: Native support for `gpt-4o-mini` and `gpt-4o`.
-- **Custom Models**: Direct input field in Settings for any custom model ID.
+| Capability | ⚡ SkoreAI (Open Source) | 🔒 Paid Alternatives (e.g. Scryn AI) |
+| :--- | :---: | :---: |
+| **Monthly Cost** | **$0 / Free Forever** (Bring your own free keys) | $20 – $50 / month recurring |
+| **Mathematical Rendering** | **Native KaTeX LaTeX Typography** | Raw unformatted text strings |
+| **Screen Share Invisibility** | **Native Display Affinity Toggle** | Proprietary wrapper |
+| **Supported Providers** | **Google Gemini, Groq, OpenRouter, OpenAI** | Locked to single proprietary vendor |
+| **Task Rulesets** | **6 Presets + Custom Persona Creator** | Hardcoded prompts |
+| **Telemetry & Privacy** | **Zero Telemetry, 100% Client-Side** | Cloud-stored sessions & analytics |
+| **Source Code** | **100% Open Source (MIT)** | Closed source / Obfuscated |
 
 ---
 
-## Getting Started
+## 🏗️ Architecture
 
-### Requirements
-- Node.js (v18+)
-- npm or pnpm
+```mermaid
+flowchart TD
+    subgraph Host["Desktop Environment"]
+        User["User Interaction"]
+        Screen["Display / Active Window"]
+    end
+
+    subgraph SkoreAI["SkoreAI Desktop Client"]
+        MainProc["Electron Main Process<br/>• desktopCapturer<br/>• Window Display Affinity (Stealth)<br/>• Global Shortcuts Engine"]
+        Preload["ContextBridge / Secure IPC"]
+        Renderer["React + Tailwind Renderer<br/>• Glassmorphic Overlay<br/>• KaTeX Math Engine<br/>• Ruleset & Response Mode Controller"]
+    end
+
+    subgraph LLMs["Direct Client-Side HTTPS Endpoints"]
+        Gemini["Google Gemini API<br/>(gemini-2.0-flash / 1.5-flash)"]
+        Groq["Groq Cloud API<br/>(llama-4-scout / llama-3.3)"]
+        OpenRouter["OpenRouter API<br/>(Free & Open Weights)"]
+        OpenAI["OpenAI API<br/>(gpt-4o-mini / gpt-4o)"]
+    end
+
+    User -->|Global Hotkeys / Mouse Clicks| MainProc
+    Screen -.->|Capture Frame| MainProc
+    MainProc <-->|IPC| Preload <-->|Events & Data| Renderer
+    Renderer -->|Direct HTTPS Request| LLMs
+    LLMs -->|Streamed Response| Renderer
+```
+
+---
+
+## 📜 Specialized Task Rulesets
+
+SkoreAI includes 6 pre-tuned behavior profiles accessible with a single click:
+
+- 💻 **Technical Interview**: Produces optimal code, Big-O Time & Space complexity ($O(N \log N)$), and critical edge cases.
+- 🎯 **Multiple Choice & Exam**: Outputs the exact letter option (e.g. **(B)**) on line 1, followed by a concise 1–2 sentence justification.
+- 📐 **Math & Physics Derivations**: Formulates complete step-by-step proofs using LaTeX typography.
+- 🐛 **Code Debugger & Refactor**: Pinpoints exact root cause, line numbers, and outputs drop-in replacement code.
+- 📝 **Meeting & Summary**: Synthesizes slides and documents into executive takeaways and action item checklists.
+- ✨ **Custom Rulesets**: Create and save your own prompt personas directly inside Settings.
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action | Description |
+| :--- | :---: | :--- |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> | **Snap & Solve** | Instantly captures the screen and triggers analysis |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> | **Toggle Overlay** | Shows or hides the floating assistant window |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> | **Boss Key** | Immediately minimizes and conceals the window |
+
+---
+
+## 🔌 Supported Providers & Models
+
+| Provider | Recommended Model | Multimodal Vision | Free Tier Available | API Key Link |
+| :--- | :--- | :---: | :---: | :--- |
+| **Google Gemini** | `gemini-2.0-flash` | Yes | Yes (1,500 req/day) | [Google AI Studio](https://aistudio.google.com/app/apikey) |
+| **Groq Cloud** | `meta-llama/llama-4-scout-17b-16e-instruct` | Yes | Yes (High speed) | [Groq Console](https://console.groq.com/keys) |
+| **OpenRouter** | `meta-llama/llama-3.2-11b-vision-instruct:free` | Yes | Yes | [OpenRouter Keys](https://openrouter.ai/keys) |
+| **OpenAI** | `gpt-4o-mini` | Yes | Standard API | [OpenAI Platform](https://platform.openai.com/api-keys) |
+
+> **Custom Models**: You can enter any custom model identifier supported by your provider directly via the Settings modal.
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
+- `npm` or `pnpm`
 
 ### Installation
 
@@ -65,35 +155,45 @@ cd SkoreAI
 # Install dependencies
 npm install
 
-# Build frontend assets
+# Build frontend production bundle
 npm run build
 
 # Start the desktop application
 npm start
 ```
 
-For live development with hot reload:
+For live development with hot-reloading:
 ```bash
 npm run dev
 ```
 
 ---
 
-## ☕ Support & Sponsorship
+## 💖 Support & Sponsorship
 
 If SkoreAI saves you time or replaces expensive monthly subscriptions for you, consider supporting its open-source development!
 
+<div align="center">
+
+<a href="#-support--sponsorship">
+  <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support%20Project-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
+</a>
+
+</div>
+
+<br/>
+
 ### 🇮🇳 Instant UPI (India)
 
-| Method | Badge | Address (Tap / Copy) |
+| Method | Badge | UPI ID (Tap / Copy) |
 | :--- | :---: | :--- |
-| **UPI** | ![UPI](https://img.shields.io/badge/UPI-Payment-097969?style=flat-square&logo=googlepay&logoColor=white) | `priyajitk@fam` |
+| **UPI Payment** | ![UPI](https://img.shields.io/badge/UPI-Payment-097969?style=flat-square&logo=googlepay&logoColor=white) | `priyajitk@fam` |
 
 ---
 
 ### 🪙 Crypto Wallets
 
-| Network | Badge | Deposit Address |
+| Network | Badge | Deposit Address (1-Click Copy) |
 | :--- | :---: | :--- |
 | **Bitcoin** | ![BTC](https://img.shields.io/badge/BTC-Bitcoin-F7931A?style=flat-square&logo=bitcoin&logoColor=white) | `bc1qv35d0afmaeqv7sscdenuuqr3spsguq35vujy0s` |
 | **Solana** | ![SOL](https://img.shields.io/badge/SOL-Solana-14F195?style=flat-square&logo=solana&logoColor=black) | `FC157UKf5RtPU3PkGmXPpw8W3npLwPTuCuk1ZYE5d53T` |
@@ -102,7 +202,7 @@ If SkoreAI saves you time or replaces expensive monthly subscriptions for you, c
 
 ---
 
-## Open-Source Governance
+## 📄 Open-Source Governance
 
 - [Contributing Guidelines](CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
@@ -112,4 +212,4 @@ If SkoreAI saves you time or replaces expensive monthly subscriptions for you, c
 
 ## License
 
-This project is licensed under the MIT License.
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
