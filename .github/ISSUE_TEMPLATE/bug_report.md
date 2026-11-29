@@ -1,0 +1,31 @@
+---
+name: Bug Report
+about: Create a report to help us improve SkoreAI
+title: '[BUG] '
+labels: bug
+assignees: ''
+---
+
+**Describe the Bug**
+A clear and concise description of what the bug is.
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Open SkoreAI with provider '...' and model '...'
+2. Press shortcut or click '...'
+3. See error
+
+**Expected Behavior**
+A clear and concise description of what you expected to happen.
+
+**Screenshots / Logs**
+If applicable, add screenshots or console output to help explain your problem.
+
+**Environment:**
+ - OS: [e.g. Windows 11, Windows 10]
+ - Node Version: [e.g. 20.x, 22.x]
+ - SkoreAI Version: [e.g. 1.0.0]
+ - Provider: [e.g. Google Gemini, Groq, OpenRouter, OpenAI]
+
+**Additional Context**
+Add any other context about the problem here.

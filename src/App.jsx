@@ -1,11 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import Header from './components/Header';
+import RulesetBar from './components/RulesetBar';
 import ScreenBar from './components/ScreenBar';
 import QuickActions from './components/QuickActions';
 import ChatView from './components/ChatView';
 import InputArea from './components/InputArea';
 import SettingsModal from './components/SettingsModal';
 import { askAI, PROVIDERS } from './services/aiService';
+import { getStoredRulesets, saveRulesets, resetRulesetsToDefault } from './services/rulesets';
 import { X } from 'lucide-react';
 
 const STORAGE_KEY = 'skoreai_settings_v1';
@@ -29,11 +31,14 @@ export default function App() {
       provider: 'gemini',
       model: 'gemini-2.0-flash',
       responseMode: 'quick',
+      activeRulesetId: 'general',
       keys: {},
       systemPrompt: 'You are SkoreAI, an intelligent, concise, and helpful desktop AI assistant. When providing mathematical formulas, calculations, or equations, always format them using standard LaTeX: use $...$ for inline math (e.g. $E = mc^2$, $O(n \\log n)$) and $$...$$ for display equations. Format code using markdown code blocks with language tags.'
     };
   });
 
+  const [rulesets, setRulesets] = useState(() => getStoredRulesets());
+  const [activeRulesetId, setActiveRulesetId] = useState(settings.activeRulesetId || 'general');
   const [responseMode, setResponseMode] = useState(settings.responseMode || 'quick');
   const [messages, setMessages] = useState([]);
   const [screenImage, setScreenImage] = useState(null);
@@ -127,6 +132,7 @@ export default function App() {
     setError(null);
 
     try {
+      const activeRuleset = rulesets.find((r) => r.id === activeRulesetId) || rulesets[0];
       const answer = await askAI({
         provider: currentProvider,
         model: settings.model || PROVIDERS[currentProvider]?.defaultModel,
@@ -134,7 +140,7 @@ export default function App() {
         prompt: promptText,
         imageDataUrl: activeImage,
         mode: responseMode,
-        systemInstruction: settings.systemPrompt,
+        systemInstruction: activeRuleset?.instruction || settings.systemPrompt,
       });
 
       const assistantMsg = {
@@ -205,6 +211,17 @@ export default function App() {
         activeProviderName={PROVIDERS[settings.provider]?.name || 'Gemini'}
       />
 
+      {/* Ruleset Persona Bar */}
+      <RulesetBar
+        rulesets={rulesets}
+        activeRulesetId={activeRulesetId}
+        onSelectRuleset={(id) => {
+          setActiveRulesetId(id);
+          saveSettings({ ...settings, activeRulesetId: id });
+        }}
+        onManageRulesets={() => setIsSettingsOpen(true)}
+      />
+
       {/* Screen Snapshot & Action Bar */}
       <ScreenBar
         screenImage={screenImage}
@@ -253,6 +270,21 @@ export default function App() {
         onClose={() => setIsSettingsOpen(false)}
         settings={settings}
         onSaveSettings={saveSettings}
+        rulesets={rulesets}
+        onSaveRulesets={(newRulesets) => {
+          setRulesets(newRulesets);
+          saveRulesets(newRulesets);
+        }}
+        onResetRulesets={() => {
+          const reset = resetRulesetsToDefault();
+          setRulesets(reset);
+          setActiveRulesetId('general');
+        }}
+        activeRulesetId={activeRulesetId}
+        onSelectRuleset={(id) => {
+          setActiveRulesetId(id);
+          saveSettings({ ...settings, activeRulesetId: id });
+        }}
       />
 
       {/* Full Image Preview Modal */}
